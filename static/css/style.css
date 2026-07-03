@@ -1,0 +1,36 @@
+/* Custom variables and utilities */
+:root {
+    --glass-bg: rgba(17, 24, 39, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.08);
+}
+
+.glass-nav {
+    background: var(--glass-bg);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+.glass-card {
+    background: rgba(31, 41, 55, 0.4);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.hover-float {
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), border-color 0.3s ease;
+}
+.hover-float:hover {
+    transform: translateY(-5px);
+    border-color: rgba(59, 130, 246, 0.5); /* Tailwind blue-500 */
+}
+
+/* Custom Scrollbar for Dashboard */
+.custom-scrollbar::-webkit-scrollbar { width: 6px; }
+.custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+.custom-scrollbar::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 10px; }
+.custom-scrollbar::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.2); }
+
+/* Progress Bar Animations */
+.metric-bar-bg { background: rgba(255,255,255,0.1); height: 6px; border-radius: 4px; overflow: hidden; margin-top: 8px;}
+.metric-bar-fill { height: 100%; background: #3b82f6; border-radius: 4px; width: 0%; transition: width 1.5s cubic-bezier(0.1, 0.7, 0.1, 1); }

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Enterprise | Design Intelligence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="bg-gray-950 text-gray-100 font-sans antialiased overflow-x-hidden">
+    <nav class="fixed w-full z-50 glass-nav border-b border-white/10 px-8 py-4 flex justify-between items-center">
+        <div class="text-2xl font-black tracking-tighter">LUMINA<span class="text-blue-500">.AI</span></div>
+        <a href="/app" class="px-6 py-2 bg-blue-600 hover:bg-blue-500 transition-colors rounded-full font-semibold text-sm">Launch Workspace</a>
+    </nav>
+
+    <main class="pt-32 pb-20 px-6 max-w-7xl mx-auto text-center relative">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-blue-600/20 blur-[120px] rounded-full -z-10"></div>
+        
+        <h1 class="text-6xl md:text-8xl font-extrabold mb-8 tracking-tight">
+            Design code.<br>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500">Decoded by AI.</span>
+        </h1>
+        <p class="text-xl text-gray-400 max-w-2xl mx-auto mb-12">
+            Upload your UI mockups and get instant, engineering-grade heuristic evaluations. Powered by Gemini 2.0 Flash Vision and Flask.
+        </p>
+        
+        <div class="flex flex-wrap justify-center gap-4 mb-16">
+            <span class="px-4 py-2 rounded-full border border-white/10 bg-white/5 text-sm flex items-center gap-2">🐍 Python 3.13.7</span>
+            <span class="px-4 py-2 rounded-full border border-white/10 bg-white/5 text-sm flex items-center gap-2">🌶️ Flask Framework</span>
+            <span class="px-4 py-2 rounded-full border border-white/10 bg-white/5 text-sm flex items-center gap-2">🧠 Gemini 2.0 Vision</span>
+            <span class="px-4 py-2 rounded-full border border-white/10 bg-white/5 text-sm flex items-center gap-2">🗄️ SQLite + SQLAlchemy</span>
+        </div>
+    </main>
+
+    <section class="max-w-7xl mx-auto px-6 py-20 border-t border-white/10">
+        <h2 class="text-3xl font-bold mb-12 text-center">Enterprise-Grade Analysis Features</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="glass-card p-8 rounded-2xl hover-float">
+                <div class="w-12 h-12 bg-blue-500/20 rounded-xl flex items-center justify-center mb-6 text-blue-400 text-2xl">📊</div>
+                <h3 class="text-xl font-bold mb-3">Component Scoring</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Breaks down your UI into structural metrics: Typography, Spacing, Contrast, and Visual Hierarchy.</p>
+            </div>
+            <div class="glass-card p-8 rounded-2xl hover-float">
+                <div class="w-12 h-12 bg-purple-500/20 rounded-xl flex items-center justify-center mb-6 text-purple-400 text-2xl">👁️</div>
+                <h3 class="text-xl font-bold mb-3">WCAG Accessibility</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Automatically detects low contrast ratios, missing focal points, and readability issues for impaired users.</p>
+            </div>
+            <div class="glass-card p-8 rounded-2xl hover-float">
+                <div class="w-12 h-12 bg-emerald-500/20 rounded-xl flex items-center justify-center mb-6 text-emerald-400 text-2xl">🎨</div>
+                <h3 class="text-xl font-bold mb-3">Palette Extraction</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Dynamically extracts the core hex codes from your mockup to ensure brand consistency and color theory adherence.</p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
